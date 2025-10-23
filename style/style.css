@@ -1,0 +1,65 @@
+@import url('https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap'); 
+body{
+    margin: 70px 0 0 0;
+    padding: 0;
+    background-color: rgb(3, 3, 3);
+   
+}
+
+.hero   { 
+width: 960px;
+height: 460px;
+background:  linear-gradient(0.00deg, rgba(9, 9, 9, 0.596),rgba(16, 16, 16, 0) 100%), url('../assets/hero-bg.png'); background-size: cover; background-position: center; display: flex; justify-content: center; align-items: center; flex-direction: column; text-align: center; padding: 20px; border-radius: 16px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); margin: 50px auto; color: rgb(255, 255, 255); font-family: 'Work Sans', sans-serif;
+
+}
+
+.hero-container{
+    width: 685px;
+
+}
+.hero-subtitle{ 
+opacity: 0.8;
+color: rgba(255, 255, 255, 1);
+
+font-family: Work Sans;
+font-size: 30px;
+font-weight: 600;
+line-height: 50%;
+letter-spacing: 0%;
+text-align: center; }
+
+.hero-title{ color: rgba(255, 255, 255, 1);
+
+font-family: Work Sans;
+font-size: 40px;
+font-weight: 700;
+line-height: 40px;
+letter-spacing: 0%;
+text-align: center;   }  
+
+.hero-description{ color: rgba(255, 255, 255, 1);
+
+font-family: Work Sans;
+font-size: 12px;
+font-weight: 500;
+line-height: 28px;
+letter-spacing: 0%;
+text-align: center;
+opacity: 0.7;
+}
+
+.hero-button{margin-top: 0px; padding: 10px 10px; background-color: rgba(82, 195, 3, 1); color: rgba(255, 255, 255, 1); font-size: 14px; font-weight: 600; border: none; border-radius: 8px; cursor: pointer; transition: background-color 0.3s ease;
+    text-decoration: none;
+
+
+}
+
+.hero-button:hover{background-color: rgb(54, 100, 14); color: rgba(255, 255, 255, 1); transform: scale(1.1);
+      z-index: 1; 
+      transition: background-color 0.2s ease, transform 0.2s ease; }
+      
+
+   a {
+    text-decoration: none;
+    color: white;
+   }
